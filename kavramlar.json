@@ -1,0 +1,146 @@
+[
+  {
+    "id": 1,
+    "terim": "HTTP",
+    "ingilizce": "HyperText Transfer Protocol",
+    "hafta": 3,
+    "tanim": "Tarayıcı ile sunucunun birbirini anlaması için kullandığı ortak mesajlaşma kuralı.",
+    "ornek": "Tarayıcı \"bana şu sayfayı at\" der, sunucu da kurala göre cevabı yollar."
+  },
+  {
+    "id": 2,
+    "terim": "Durum kodu",
+    "ingilizce": "Status code",
+    "hafta": 3,
+    "tanim": "Bir siteye istek attığında sunucunun \"işlemin sonucu ne oldu\" diye geri yolladığı 3 haneli durum numarasıdır.",
+    "ornek": "200 \"tamam, hallettim\" derken, 404 \"öyle bir şey yok\" demektir."
+  },
+  {
+    "id": 3,
+    "terim": "Content-Type",
+    "ingilizce": "Content-Type",
+    "hafta": 3,
+    "tanim": "Sunucudan gelen paketin içindeki dosyanın ne olduğunu söyleyen etikettir. Tarayıcı buna bakıp gelen şeyin bir web sayfası mı, resim mi yoksa düz yazı mı olduğunu anlayıp ekrana açar.",
+    "ornek": "Bozok Üniversitesi'nin ana sayfası (bozok.edu.tr) text/html etiketiyle geldiği için ekranda normal bir web sayfası açıldı, UserWay isteği ise application/json ile geldiği için arka planda sadece veri çekti."
+  },
+  {
+    "id": 4,
+    "terim": "Git",
+    "ingilizce": "Git",
+    "hafta": 4,
+    "tanim": "Kodundaki değişiklikleri adım adım kaydedip istediğin zaman eski hâline dönmeni sağlayan, doğrudan bilgisayarında çalışan sürüm kontrol sistemidir (GitHub ise bu kayıtları internette sakladığımız sitedir).",
+    "ornek": "Kod bozulduğunda dün çalışan sorunsuz hâline geri dönmek için Git kullanılır."
+  },
+  {
+    "id": 5,
+    "terim": "Commit",
+    "ingilizce": "Commit",
+    "hafta": 4,
+    "tanim": "Projende yaptığın değişikliklerin kısa bir notla birlikte tutulan kaydıdır.",
+    "ornek": "README dosyası kaydedilip \"İlk taahhüt\" notu düşüldüğünde bir commit atılmış olur."
+  },
+  {
+    "id": 6,
+    "terim": "Depo",
+    "ingilizce": "Repository",
+    "hafta": 4,
+    "tanim": "Bir projenin hem bütün dosyalarının hem de geçmişteki tüm kayıtlarının bir arada durduğu ana klasördür.",
+    "ornek": "GitHub'da açtığım bmh231-sozluk projesi bir depodur."
+  },
+  {
+    "id": 7,
+    "terim": "HTML",
+    "ingilizce": "HyperText Markup Language",
+    "hafta": 5,
+    "tanim": "Bir web sayfasının iskeletini ve içeriğini oluşturan işaretleme dilidir (programlama dili değildir).",
+    "ornek": "Sayfaya bir başlık, paragraf ya da resim koymak istendiğinde bunlar HTML etiketleriyle eklenir."
+  },
+  {
+    "id": 8,
+    "terim": "CSS",
+    "ingilizce": "Cascading Style Sheets",
+    "hafta": 5,
+    "tanim": "HTML ile kurulan sayfa yapısına renk, yazı tipi ve yerleşim gibi görsel özellikleri veren tasarım dilidir.",
+    "ornek": "Siyah-beyaz duran bir yazının rengini mor yapmak ya da bir kutuyu ekranın ortasına almak için CSS kullanılır."
+  },
+  {
+    "id": 9,
+    "terim": "Semantik etiket",
+    "ingilizce": "Semantic element",
+    "hafta": 5,
+    "tanim": "Adına bakınca içinde ne barındırdığını hem tarayıcıya hem de arama motorlarına belli eden anlamlı HTML etiketleridir.",
+    "ornek": "Sıradan bir <div> yerine sayfanın en üst bölümü için <header>, en alt kısmı için <footer> kullanmak semantik etikettir (Bozok sitesinde <main>, MDN'de ise <article> etiketi kullanılmamıştı)."
+  },
+  {
+    "id": 10,
+    "terim": "JavaScript",
+    "ingilizce": "JavaScript",
+    "hafta": 6,
+    "tanim": "Web sayfalarına hareket ve etkileşim kazandıran, tarayıcıların doğrudan çalıştırdığı programlama dilidir (Java ile alakası yoktur).",
+    "ornek": "Sayfada bir butona basınca menünün açılması ya da formun kontrol edilmesi JavaScript ile yapılır."
+  },
+  {
+    "id": 11,
+    "terim": "DOM",
+    "ingilizce": "Document Object Model",
+    "hafta": 6,
+    "tanim": "Tarayıcının HTML kodlarını okuyup bellekte oluşturduğu canlı nesne ağacıdır; JavaScript sayfayı bu ağaç üzerinden değiştirir ve sonuç anında ekrana yansır.",
+    "ornek": "Tarayıcıda Elements sekmesi açıldığında görülen o iç içe geçmiş etiket yapısı aslında DOM'dur."
+  },
+  {
+    "id": 12,
+    "terim": "Olay",
+    "ingilizce": "Event",
+    "hafta": 6,
+    "tanim": "Kullanıcının ya da tarayıcının sayfada yaptığı tıklama, tuşa basma, form gönderme veya sayfanın yüklenmesi gibi her türlü harekettir.",
+    "ornek": "Bir butona tıklamak bir olaydır; JavaScript addEventListener ile bu tıklamayı yakalayıp ekrana mesaj çıkarabilir."
+  },
+  {
+    "id": 13,
+    "terim": "JSON",
+    "ingilizce": "JavaScript Object Notation",
+    "hafta": 7,
+    "tanim": "Verileri \"anahtar\": değer şeklinde saklayan, kuralları katı olan (tırnak ve virgüllere dikkat edilen) düz yazı biçimidir.",
+    "ornek": "Hazırladığım kavramlar.json dosyası ile MDN'de gördüğüm search-index.json birer JSON dosyasıdır."
+  },
+  {
+    "id": 14,
+    "terim": "API",
+    "ingilizce": "Application Programming Interface",
+    "hafta": 7,
+    "tanim": "İki farklı programın veya sitenin birbiriyle konuşup veri alışverişi yapmasını sağlayan aracıdır. Bir sistemin dışarıya \"benden şu şekilde bilgi alabilirsin\" diye açtığı kapıdır.",
+    "ornek": "Bozok Üniversitesi'nin sitesinde (bozok.edu.tr) gördüğüm api.userway.org adresi, dışarıya veri gönderen bir API'dir."
+  },
+  {
+    "id": 15,
+    "terim": "fetch",
+    "ingilizce": "Fetch API",
+    "hafta": 7,
+    "tanim": "JavaScript'te bir adrese gidip veri isteyen ama o veri gelene kadar sayfayı dondurmayan fonksiyondur.",
+    "ornek": "Network sekmesinin Type kısmında fetch yazan satırlar, sayfa yenilenmeden arka planda veri çeken bu fonksiyonun istekleridir."
+  },
+  {
+    "id": 16,
+    "terim": "Framework",
+    "ingilizce": "Framework",
+    "hafta": 9,
+    "tanim": "Kod yazarken her şeyi sıfırdan ayarlamak yerine bize hazır bir düzen ve kurallar sunan çatıdır. Kütüphaneyi projeye biz çağırırız ama framework iskeleti baştan kendi kurar, bizim yazdığımız kodu içine alır.",
+    "ornek": "Angular, Vue ve Next.js birer framework'tür (incelediğim iki sitede bunların izini aradım ama bulamadım, MDN'de sadece Lit izi çıktı)."
+  },
+  {
+    "id": 17,
+    "terim": "Bileşen",
+    "ingilizce": "Component",
+    "hafta": 9,
+    "tanim": "Bir sayfanın kendi tasarımı ve görevi olan, tekrar kullanılabilen küçük parçasıdır.",
+    "ornek": "Bir sitedeki buton, ürün kartı ya da üst menü birer bileşendir ve sayfa bunların LEGO gibi birleşmesiyle oluşur."
+  },
+  {
+    "id": 18,
+    "terim": "React",
+    "ingilizce": "React",
+    "hafta": 9,
+    "tanim": "Sayfaları küçük parçalardan oluşturmamızı sağlayan bir JavaScript kütüphanesidir. Ekranda bir bilgi değiştiğinde tüm sayfayı yenilemek yerine sadece değişen kısmı günceller; katı kurallar koymadığı için de framework değil kütüphane olarak geçer.",
+    "ornek": "Next.js aracı da bu React kütüphanesinin üzerine kurulmuştur."
+  }
+]
