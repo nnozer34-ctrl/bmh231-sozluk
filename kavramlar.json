@@ -28,7 +28,7 @@
     "terim": "Git",
     "ingilizce": "Git",
     "hafta": 4,
-    "tanim": "Projede yaptığımız kod değişikliklerini adım adım takip etmemizi, eski sürümlere dönebilmemizi ve ekip arkadaşlarımızla aynı proje üzerinden birbirimizin işini bozmadan çalışmamızı sağlayan sürüm kontrol sistemidir.",
+    "tanim": "Projede yaptığımız kod değişikliklerini adım adım takip etmemizi ve eski sürümlere dönebilmemizi sağlayan sürüm kontrol sistemidir. Ekip arkadaşlarımızla aynı proje üzerinde birbirimizin işini bozmadan çalışmamızı da sağlar.",
     "ornek": "Kod bozulduğunda dün çalışan sorunsuz hâline geri dönmek için Git kullanılır."
   },
   {
@@ -36,8 +36,8 @@
     "terim": "Commit",
     "ingilizce": "Commit",
     "hafta": 4,
-    "tanim": "Projede yaptığımız değişiklikleri kısa bir notla birlikte yerel depoya kalıcı olarak kaydetme işlemidir. Bu kayıtlar sayesinde kodda sorun çıkarsa eski sürüme kolayca dönebiliriz.",
-    "ornek": "README dosyası kaydedilip \"İlk taahhüt\" notu düşüldüğünde bir commit atılmış olur."
+    "tanim": "Projede yaptığımız değişiklikleri kısa bir notla birlikte yerel depoya kalıcı olarak kaydetmektir. Bu kayıtlar sayesinde kodda sorun çıkarsa eski sürüme kolayca dönebiliriz.",
+    "ornek": "README dosyası kaydedilip \"İlk commit\" notu düşüldüğünde bir commit atılmış olur."
   },
   {
     "id": 6,
@@ -84,16 +84,16 @@
     "terim": "DOM",
     "ingilizce": "Document Object Model",
     "hafta": 6,
-    "tanim": "Tarayıcının HTML kodlarını okuyup bellekte oluşturduğu canlı nesne ağacıdır; JavaScript sayfayı bu ağaç üzerinden değiştirir ve sonuç anında ekrana yansır.",
-    "ornek": "Tarayıcıda Elements sekmesi açıldığında görülen o iç içe geçmiş etiket yapısı aslında DOM'dur."
+    "tanim": "HTML etiketlerinin tarayıcıda iç içe bir ağaç gibi tutulmuş hâlidir. JavaScript sayfada bir şeyi değiştirmek istediğinde bu ağacı kullanır.",
+    "ornek": "F12 ile açılan Elements sekmesinde görülen iç içe etiket yapısı DOM'dur."
   },
   {
     "id": 12,
     "terim": "Olay",
     "ingilizce": "Event",
     "hafta": 6,
-    "tanim": "Kullanıcının sayfada yaptığı tıklama, tuşa basma, form gönderme ya da tarayıcının sayfayı yüklemesi gibi her türlü harekettir.",
-    "ornek": "Bir butona tıklamak bir olaydır; JavaScript addEventListener ile bu tıklamayı yakalayıp ekrana mesaj çıkarabilir."
+    "tanim": "Kullanıcının sayfada yaptığı tıklama, tuşa basma ya da form gönderme gibi hareketlerdir. Sayfanın yüklenmesi de bir olaydır.",
+    "ornek": "Bir butona tıklandığında JavaScript bunu addEventListener ile yakalayıp ekrana mesaj çıkarabilir."
   },
   {
     "id": 13,
@@ -108,7 +108,7 @@
     "terim": "API",
     "ingilizce": "Application Programming Interface",
     "hafta": 7,
-    "tanim": "İki farklı uygulamanın veya sitenin birbiriyle konuşup veri alışverişi yapmasını sağlayan aracıdır. Bir sistemin kendi verilerini dışarıya doğrudan açmak yerine, \"benden şu kurallarla bilgi alabilirsin\" diyerek açtığı kapıdır.",
+    "tanim": "İki farklı uygulamanın veya sitenin birbiriyle konuşup veri alışverişi yapmasını sağlayan aracıdır. Bir sistem verilerini dışarıya doğrudan açmaz, \"benden şu kurallarla bilgi alabilirsin\" der.",
     "ornek": "Bozok Üniversitesi'nin sitesinde (bozok.edu.tr) gördüğümüz api.userway.org adresi, dışarıya veri gönderen bir API'dir."
   },
   {
@@ -125,7 +125,7 @@
     "ingilizce": "Framework",
     "hafta": 9,
     "tanim": "Kod yazarken her şeyi sıfırdan ayarlamak yerine bize hazır bir düzen ve kurallar sunan yapıdır. Kütüphaneyi projeye biz çağırırız ama framework iskeleti baştan kendi kurar, bizim yazdığımız kodu içine alır.",
-    "ornek": "Angular, Vue ve Next.js birer framework'tür (incelediğimiz iki sitede bunların izini aradık ama bulamadık, MDN'de sadece Lit izi çıktı)."
+    "ornek": "Angular ve Vue birer framework'tür (incelediğimiz iki sitede bunların izini aradık ama bulamadık, MDN'de sadece Lit izi çıktı)."
   },
   {
     "id": 17,
@@ -140,7 +140,63 @@
     "terim": "React",
     "ingilizce": "React",
     "hafta": 9,
-    "tanim": "Sayfaları küçük parçalardan oluşturmamızı sağlayan bir JavaScript kütüphanesidir. Ekranda bir bilgi değiştiğinde tüm sayfayı yenilemek yerine sadece değişen kısmı günceller; katı kurallar koymadığı için de framework değil kütüphane olarak geçer.",
+    "tanim": "Sayfaları küçük parçalardan oluşturmamızı sağlayan bir JavaScript kütüphanesidir. Ekranda bir bilgi değiştiğinde tüm sayfayı yenilemek yerine sadece değişen kısmı günceller. Katı kurallar koymadığı için de framework değil kütüphane olarak geçer.",
     "ornek": "Next.js aracı da bu React kütüphanesinin üzerine kurulmuştur."
+  },
+  {
+    "id": 19,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucu sayfayı boş bir iskelet olarak yollar, içeriği tarayıcı kendi içinde JavaScript çalıştırıp oluşturur. Başta kısa bir yüklenme süresi olur ama açıldıktan sonra sayfa içi geçişler çok hızlıdır.",
+    "ornek": "Giriş yapılarak kullanılan öğrenci not sistemleri ve e-posta kutuları bu yöntemle çalışır."
+  },
+  {
+    "id": 20,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Kullanıcı sayfayı açtığı an sunucu verileri toplar ve sayfayı tamamen hazırlayıp dolu hâlde gönderir. Sayfa açılır açılmaz her şey görünür ve arama motorları içeriği rahatça okur.",
+    "ornek": "Sürekli güncellenen haber siteleri ve üniversitenin duyuru sayfaları SSR kullanır."
+  },
+  {
+    "id": 21,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfalar kullanıcı daha istemeden önce, proje derlenirken tümü bir kez hazırlanır. Sunucu kendisine gelen her istekte bu hazır dosyaları bekletmeden doğrudan gönderir.",
+    "ornek": "İçeriği sık değişmeyen kişisel bloglar, ders notu siteleri veya ürün tanıtım sayfaları bu yöntemle hazırlanır."
+  },
+  {
+    "id": 22,
+    "terim": "Meta-framework",
+    "ingilizce": "Meta-framework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi arayüz araçlarının üstüne kurulan bir yapıdır. Sayfa geçişleri, hızlandırma ve her sayfa için farklı render (CSR, SSR, SSG) seçme gibi işleri kendisiyle birlikte getirir.",
+    "ornek": "React üstüne kurulan Next.js ve Vue üstüne kurulan Nuxt buna örnektir."
+  },
+  {
+    "id": 23,
+    "terim": "Backend",
+    "ingilizce": "Backend",
+    "hafta": 11,
+    "tanim": "Kullanıcının doğrudan görmediği, arka planda sunucuda çalışan taraftır. Gelen istekleri karşılar, yetki kontrolü yapar ve veritabanı işlemlerini yönetir.",
+    "ornek": "Öğrenci bilgi sistemine girilen notun geçerli olup olmadığını kontrol edip veritabanına kaydeden sistem backend'dir."
+  },
+  {
+    "id": 24,
+    "terim": "Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen isteklerin adresine ve yöntemine (GET, POST gibi) bakarak hangi işleve gideceğini belirleyen sistemdir. Gelen her isteği doğru kod parçasıyla eşleştirir.",
+    "ornek": "GET isteğiyle verilerin listelenmesi, POST isteğiyle yeni kayıt eklenmesi yönlendirme sayesinde olur."
+  },
+  {
+    "id": 25,
+    "terim": "Ara katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen bir isteğin hedefine ulaşmadan önce geçtiği ortak kontrol adımlarıdır. Oturum kontrolü veya kayıt tutma gibi tekrar eden işleri tek yerden yönetir.",
+    "ornek": "Giriş yapmadan not sayfasına girmeye çalışıldığında, isteği durdurup kullanıcıyı giriş ekranına yönlendiren yapı ara katmandır."
   }
 ]
