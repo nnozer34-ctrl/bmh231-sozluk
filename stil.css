@@ -1,0 +1,41 @@
+body {
+    font-family: Verdana, sans-serif;
+    margin: 20px;
+    background-color: #f7f3ff;
+}
+
+h1 {
+    color: #6a3fa0;
+}
+
+.arac-cubugu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+}
+
+.kart {
+    padding: 16px;
+    border: 1px solid #9b6dd6;
+    border-radius: 10px;
+    font-size: 16px;
+    background-color: white;
+}
+
+.ingilizce {
+    font-size: 14px;
+    color: gray;
+}
+
+.etiket {
+    display: inline-block;
+    padding: 4px 8px;
+    background-color: #e8dcff;
+}
