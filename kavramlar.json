@@ -21,7 +21,7 @@
     "ingilizce": "Content-Type",
     "hafta": 3,
     "tanim": "Sunucudan gelen paketin içindeki dosyanın ne olduğunu söyleyen etikettir. Tarayıcı buna bakıp gelen şeyin bir web sayfası mı, resim mi yoksa düz yazı mı olduğunu anlayıp ona göre ekrana işler.",
-    "ornek": "Bozok Üniversitesi'nin ana sayfası (bozok.edu.tr) text/html etiketiyle geldiği için ekranda normal bir web sayfası açıldı, UserWay isteği ise application/json ile geldiği için arka planda sadece veri çekti."
+    "ornek": "Tarayıcı text/html gelen dosyayı sayfa olarak açar, application/json geleni ise veri olarak okur."
   },
   {
     "id": 4,
@@ -109,7 +109,7 @@
     "ingilizce": "Application Programming Interface",
     "hafta": 7,
     "tanim": "İki farklı uygulamanın veya sitenin birbiriyle konuşup veri alışverişi yapmasını sağlayan aracıdır. Bir sistem verilerini dışarıya doğrudan açmaz, \"benden şu kurallarla bilgi alabilirsin\" der.",
-    "ornek": "Bozok Üniversitesi'nin sitesinde (bozok.edu.tr) gördüğümüz api.userway.org adresi, dışarıya veri gönderen bir API'dir."
+    "ornek": "Derste veri çektiğimiz /api/projeler adresi bir API'dir. Sunucu verileri bize bu adres üzerinden belirli kurallarla verir."
   },
   {
     "id": 15,
@@ -125,7 +125,7 @@
     "ingilizce": "Framework",
     "hafta": 9,
     "tanim": "Kod yazarken her şeyi sıfırdan ayarlamak yerine bize hazır bir düzen ve kurallar sunan yapıdır. Kütüphaneyi projeye biz çağırırız ama framework iskeleti baştan kendi kurar, bizim yazdığımız kodu içine alır.",
-    "ornek": "Angular ve Vue birer framework'tür (incelediğimiz iki sitede bunların izini aradık ama bulamadık, MDN'de sadece Lit izi çıktı)."
+    "ornek": "Angular ve Vue birer framework'tür. Sayfanın iskeletini kendileri hazırlar, biz sadece kendi kodumuzu içine yerleştiririz."
   },
   {
     "id": 17,
@@ -141,7 +141,7 @@
     "ingilizce": "React",
     "hafta": 9,
     "tanim": "Sayfaları küçük parçalardan oluşturmamızı sağlayan bir JavaScript kütüphanesidir. Ekranda bir bilgi değiştiğinde tüm sayfayı yenilemek yerine sadece değişen kısmı günceller. Katı kurallar koymadığı için de framework değil kütüphane olarak geçer.",
-    "ornek": "Next.js aracı da bu React kütüphanesinin üzerine kurulmuştur."
+    "ornek": "Bir sitede beğeni sayısı değişince sayfa yenilenmeden sadece o sayı güncellenir."
   },
   {
     "id": 19,
