@@ -149,7 +149,7 @@
     "ingilizce": "Client-Side Rendering",
     "hafta": 10,
     "tanim": "Sunucu sayfayı boş bir iskelet olarak yollar, içeriği tarayıcı kendi içinde JavaScript çalıştırıp oluşturur. Başta kısa bir yüklenme süresi olur ama açıldıktan sonra sayfa içi geçişler çok hızlıdır.",
-    "ornek": "Giriş yapılarak kullanılan öğrenci not sistemleri ve e-posta kutuları bu yöntemle çalışır."
+    "ornek": "Giriş yapılarak kullanılan öğrenci not sistemleri ve e-posta kutuları genellikle bu yöntemle çalışır."
   },
   {
     "id": 20,
@@ -157,7 +157,7 @@
     "ingilizce": "Server-Side Rendering",
     "hafta": 10,
     "tanim": "Kullanıcı sayfayı açtığı an sunucu verileri toplar ve sayfayı tamamen hazırlayıp dolu hâlde gönderir. Sayfa açılır açılmaz her şey görünür ve arama motorları içeriği rahatça okur.",
-    "ornek": "Sürekli güncellenen haber siteleri ve üniversitenin duyuru sayfaları SSR kullanır."
+    "ornek": "Sürekli güncellenen haber siteleri ve üniversitenin duyuru sayfaları genellikle SSR kullanır."
   },
   {
     "id": 21,
