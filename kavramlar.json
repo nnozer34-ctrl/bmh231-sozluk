@@ -69,7 +69,7 @@
     "ingilizce": "Semantic element",
     "hafta": 5,
     "tanim": "Adına bakınca içinde ne barındırdığını hem tarayıcıya hem de arama motorlarına belli eden anlamlı HTML etiketleridir.",
-    "ornek": "Sıradan bir <div> yerine sayfanın en üst bölümü için <header>, en alt kısmı için <footer> kullanmak semantik etikettir (Bozok sitesinde <main>, MDN'de ise <article> etiketi kullanılmamıştı)."
+    "ornek": "Sıradan bir <div> yerine sayfanın en üst bölümü için <header>, en alt kısmı için <footer> kullanmak semantik etikettir."
   },
   {
     "id": 10,
@@ -198,5 +198,45 @@
     "hafta": 11,
     "tanim": "Sunucuya gelen bir isteğin hedefine ulaşmadan önce geçtiği ortak kontrol adımlarıdır. Oturum kontrolü veya kayıt tutma gibi tekrar eden işleri tek yerden yönetir.",
     "ornek": "Giriş yapmadan not sayfasına girmeye çalışıldığında, isteği durdurup kullanıcıyı giriş ekranına yönlendiren yapı ara katmandır."
+  },
+  {
+    "id": 26,
+    "terim": "Birincil anahtar",
+    "ingilizce": "Primary key",
+    "hafta": 12,
+    "tanim": "Tablodaki her kayda verilen özel numarayı ya da bilgiyi tutan sütundur. Aynı değer iki satırda olamaz ve boş bırakılamaz, böylece kayıtlar birbirine karışmaz.",
+    "ornek": "Okuldaki öğrenci numaramız ya da kavramlar.json dosyasındaki id alanı birer birincil anahtardır."
+  },
+  {
+    "id": 27,
+    "terim": "Yabancı anahtar",
+    "ingilizce": "Foreign key",
+    "hafta": 12,
+    "tanim": "İki tabloyu birbirine bağlamak için kullanılan sütundur. Diğer tablodaki birincil anahtarı gösterir, bu sayede aynı bilgiyi her yere tekrar yazmamıza gerek kalmaz.",
+    "ornek": "Siparişler tablosundaki musteri_id sütunu, müşteriler tablosundaki id sütununu göstererek o siparişi kimin verdiğini bulmamızı sağlar."
+  },
+  {
+    "id": 28,
+    "terim": "Doküman veritabanı",
+    "ingilizce": "Document database",
+    "hafta": 12,
+    "tanim": "Verileri klasik tablolar yerine JSON benzeri belgeler içinde saklayan veritabanıdır. Her kaydın alanları birebir aynı olmak zorunda değildir.",
+    "ornek": "Bir alışveriş sitesinde telefonun ekran boyutunu, ayakkabının numarasını saklamak için MongoDB kullanılabilir."
+  },
+  {
+    "id": 29,
+    "terim": "Anahtar–değer veritabanı",
+    "ingilizce": "Key–value database",
+    "hafta": 12,
+    "tanim": "Verileri sözlük mantığıyla bir ad (anahtar) ve onun karşılığı (değer) şeklinde tutan veritabanıdır. Genelde bellekte çalıştığı için okuma hızı oldukça yüksektir.",
+    "ornek": "Bir sitede kullanıcının giriş yapıp yapmadığını ya da bir sayfanın kaç kez açıldığını tutmak için Redis kullanılır."
+  },
+  {
+    "id": 30,
+    "terim": "Çizge veritabanı",
+    "ingilizce": "Graph database",
+    "hafta": 12,
+    "tanim": "Verileri tablo yerine bir ağ gibi, yani öğeler ve aralarındaki bağlantılar şeklinde saklayan veritabanıdır. İlişkileri takip etmemizi kolaylaştırır.",
+    "ornek": "Sosyal medyadaki \"tanıyor olabileceğin kişiler\" önerileri ya da \"bunu alanlar şunu da aldı\" kısımları Neo4j ile yapılabilir."
   }
 ]
